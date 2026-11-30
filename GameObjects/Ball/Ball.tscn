@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dlkxsefx0vrpv"]
+
+[ext_resource type="Texture2D" uid="uid://b5ltsy2s0fcph" path="res://GameObjects/Ball/Ball.png" id="2_lwqi0"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_lhw50"]
+bounce = 1.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_yyoji"]
+radius = 8.0
+
+[node name="Ball" type="RigidBody2D" unique_id=678374622]
+physics_material_override = SubResource("PhysicsMaterial_lhw50")
+gravity_scale = 0.0
+linear_damp = 1.5
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=376657824]
+texture = ExtResource("2_lwqi0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=789018619]
+scale = Vector2(0.5, 0.5)
+shape = SubResource("CircleShape2D_yyoji")
